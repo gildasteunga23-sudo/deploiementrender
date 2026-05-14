@@ -24,4 +24,9 @@ public class EtudiantController {
             new Etudiant(4L, "David Essama",  "Informatique")
         );
     }
+
+    @GetMapping("/")
+public String home() {
+    return "API Samson fonctionne 🚀";
+}
 }
